@@ -473,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0049-group-anagrams) |
+| [0091-decode-ways](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0091-decode-ways) |
 | [0151-reverse-words-in-a-string](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0242-valid-anagram) |
@@ -588,6 +589,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0070-climbing-stairs) |
+| [0091-decode-ways](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0091-decode-ways) |
 | [0198-house-robber](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0213-house-robber-ii) |
 | [0338-counting-bits](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0338-counting-bits) |
