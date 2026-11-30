@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0009-palindrome-number) |
+| [0062-unique-paths](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0231-power-of-two) |
@@ -588,6 +589,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0091-decode-ways) |
 | [0198-house-robber](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0198-house-robber) |
@@ -948,4 +950,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0128-longest-consecutive-sequence) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
