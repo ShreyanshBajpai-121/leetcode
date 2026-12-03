@@ -29,9 +29,7 @@ class Solution {
     min = Math.min(min, ans + 1);
 }
 
-               if (ans != Integer.MAX_VALUE) {
-    min = Math.min(min, ans + 1);
-}
+
             }
         }
 
