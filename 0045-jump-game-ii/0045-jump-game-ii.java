@@ -28,9 +28,7 @@ class Solution {
                 if (ans != Integer.MAX_VALUE) {
     min = Math.min(min, ans + 1);
 }
-
-
-            }
+    }
         }
 
         return dp[i] = min;
