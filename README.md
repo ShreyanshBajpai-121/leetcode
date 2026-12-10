@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0283-move-zeroes) |
+| [0322-coin-change](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0322-coin-change) |
 | [0349-intersection-of-two-arrays](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -624,6 +625,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0338-counting-bits) |
 | [0740-delete-and-earn](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0746-min-cost-climbing-stairs) |
@@ -897,6 +899,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0226-invert-binary-tree) |
+| [0322-coin-change](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0958-check-completeness-of-a-binary-tree) |
@@ -1020,4 +1023,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/1025-divisor-game) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
