@@ -641,6 +641,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1289-minimum-falling-path-sum-ii](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/1289-minimum-falling-path-sum-ii) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
+| [2787-ways-to-express-an-integer-as-sum-of-powers](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/2787-ways-to-express-an-integer-as-sum-of-powers) |
 | [3693-climbing-stairs-ii](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/3693-climbing-stairs-ii) |
 ## Recursion
 |  |
