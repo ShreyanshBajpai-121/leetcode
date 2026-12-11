@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0485-max-consecutive-ones) |
+| [0494-target-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0523-continuous-subarray-sum) |
@@ -627,6 +628,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0338-counting-bits) |
+| [0494-target-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0494-target-sum) |
 | [0740-delete-and-earn](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0918-maximum-sum-circular-subarray](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0918-maximum-sum-circular-subarray) |
@@ -819,6 +821,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0078-subsets) |
 | [0257-binary-tree-paths](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0257-binary-tree-paths) |
+| [0494-target-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0494-target-sum) |
 ## Tree
 |  |
 | ------- |
@@ -1027,8 +1030,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0322-coin-change) |
+| [0494-target-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0494-target-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0322-coin-change) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
