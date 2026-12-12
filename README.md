@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [0979-di-string-match](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0979-di-string-match) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1049-last-stone-weight-ii](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/1049-last-stone-weight-ii) |
 | [1051-height-checker](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/1051-height-checker) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1200-minimum-absolute-difference](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/1200-minimum-absolute-difference) |
@@ -637,6 +638,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0931-minimum-falling-path-sum) |
 | [1013-fibonacci-number](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/1013-fibonacci-number) |
 | [1025-divisor-game](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/1025-divisor-game) |
+| [1049-last-stone-weight-ii](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/1049-last-stone-weight-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/1137-n-th-tribonacci-number) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -1037,6 +1039,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0494-target-sum) |
+| [1049-last-stone-weight-ii](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -1046,4 +1049,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0494-target-sum) |
+| [1049-last-stone-weight-ii](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
