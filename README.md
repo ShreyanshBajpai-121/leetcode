@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0279-perfect-squares) |
 | [0326-power-of-three](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0342-power-of-four) |
+| [0343-integer-break](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0343-integer-break) |
 | [0367-valid-perfect-square](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0415-add-strings) |
@@ -639,6 +640,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0338-counting-bits) |
+| [0343-integer-break](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0343-integer-break) |
 | [0416-partition-equal-subset-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0494-target-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0516-longest-palindromic-subsequence) |
