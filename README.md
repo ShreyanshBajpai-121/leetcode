@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0474-ones-and-zeroes](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0496-next-greater-element-i) |
@@ -519,6 +520,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0443-string-compression) |
 | [0459-repeated-substring-pattern](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0459-repeated-substring-pattern) |
+| [0474-ones-and-zeroes](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0516-longest-palindromic-subsequence](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0657-robot-return-to-origin](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0657-robot-return-to-origin) |
 | [0680-valid-palindrome-ii](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0680-valid-palindrome-ii) |
@@ -644,6 +646,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0338-counting-bits) |
 | [0343-integer-break](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0343-integer-break) |
 | [0416-partition-equal-subset-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0494-target-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0518-coin-change-ii) |
@@ -1057,6 +1060,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/1049-last-stone-weight-ii) |
@@ -1070,6 +1074,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/1049-last-stone-weight-ii) |
 ## Longest Common Subsequence
