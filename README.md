@@ -1110,4 +1110,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0354-russian-doll-envelopes) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/ShreyanshBajpai-121/leetcode/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
